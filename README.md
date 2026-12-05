@@ -20,7 +20,7 @@ Hover over an icon to see its name.
 <div align="center">
 <img src="https://cdn.simpleicons.org/virustotal" title="VirusTotal" alt="VirusTotal" width="40" height="40"/>&nbsp;
 <img src="https://cdn.simpleicons.org/wireshark" title="Wireshark (learning)" alt="Wireshark" width="40" height="40"/>&nbsp;
-<img src="https://cdn.simpleicons.org/splunk" title="Splunk (learning)" alt="Splunk" width="40" height="40"/>&nbsp;
+<img src="https://cdn.simpleicons.org/splunk/888888" title="Splunk (learning)" alt="Splunk" width="40" height="40"/>&nbsp;
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" title="Microsoft Sentinel / Azure (learning)" alt="Azure" width="40" height="40"/>
 </div>
 
