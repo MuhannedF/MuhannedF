@@ -79,7 +79,7 @@ An Ubuntu 26.04 virtual machine used as a sandbox for handling malicious samples
 
 # Evidence portfolio
 
-All my work lives in **[cyber-security-studies](https://github.com/MuhannedF/cyber-security-studies)**, organised into numbered SOC skill categories (SIEM, incident triage, incident response, ITSM, customer relations, networking, threat hunting, managed security services). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/cyber-security-studies/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and its status.
+All my work lives in **[cyber-security-studies](https://github.com/MuhannedF/cyber-security-studies)**, with each project filed under the SOC skill it proves (incident triage, networking and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/cyber-security-studies/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
 
 # Learning
 
