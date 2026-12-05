@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0f2a3d"/>
+      <stop offset="1" stop-color="#0e4d4a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#2dd4bf" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#2dd4bf" stroke-opacity="0.55" stroke-width="3">
+    <path d="M110 92 L150 78 L190 92 V140 C190 170 170 190 150 200 C130 190 110 170 110 140 Z"/>
+    <path d="M132 140 L146 154 L170 126"/>
+  </g>
+  <text x="600" y="128" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">SOC Analyst in Training</text>
+  <text x="600" y="172" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#a7f3d0">Detecting, triaging and documenting threats, one project at a time</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#e2e8f0" text-anchor="middle">
+    <g transform="translate(330 222)"><rect x="-75" y="-20" width="150" height="34" rx="17" fill="none" stroke="#94a3b8"/><text y="3">Phishing Analysis</text></g>
+    <g transform="translate(495 222)"><rect x="-75" y="-20" width="150" height="34" rx="17" fill="none" stroke="#94a3b8"/><text y="3">Email Security</text></g>
+    <g transform="translate(645 222)"><rect x="-60" y="-20" width="120" height="34" rx="17" fill="none" stroke="#94a3b8"/><text y="3">Home Lab</text></g>
+    <g transform="translate(780 222)"><rect x="-60" y="-20" width="120" height="34" rx="17" fill="none" stroke="#94a3b8"/><text y="3">Linux</text></g>
+    <g transform="translate(905 222)"><rect x="-50" y="-20" width="100" height="34" rx="17" fill="none" stroke="#94a3b8"/><text y="3">SIEM</text></g>
+  </g>
+</svg>
