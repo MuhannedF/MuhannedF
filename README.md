@@ -6,6 +6,8 @@
 
 - 🎓 Studying the **SOC+** programme with Empirical Training (Cyber Hub): SIEM, incident triage, incident response, ITSM and threat intelligence
 - 🔎 Analysing real phishing emails: body red flags, SPF / DKIM / DMARC, relay hops, WHOIS and VirusTotal
+- 🗺️ Mapping attacks to **MITRE ATT&CK** and the cyber kill chain
+- 🚦 Triaging like a SOC: rating incidents **P1–P4** and writing **customer-facing analyst notes**
 - 🧪 Running my own **home lab** in VirtualBox (Ubuntu sandbox) to handle malicious samples safely
 - 📂 Building an **evidence portfolio** that shows what I can do, not just what I've read
 - 🎯 Working toward **CompTIA Security+** and a first role in a Security Operations Centre
@@ -45,7 +47,7 @@ Hover over an icon to see its name.
 </div>
 </td></tr></table>
 
-Also: email header analysis (MXToolbox), SPF / DKIM / DMARC checks, WHOIS and IP reputation, IOC extraction, the cyber kill chain, phishing / BEC / spoofing techniques.
+Also: email header analysis (MXToolbox), SPF / DKIM / DMARC checks, WHOIS and IP reputation, IOC extraction, MITRE ATT&CK mapping (ATT&CK Navigator), the cyber kill chain, incident prioritisation (impact + urgency, P1–P4), analyst notes, phishing / BEC / spoofing techniques.
 
 # Projects
 
@@ -57,10 +59,13 @@ To make my projects easy to scan, here's what the icons in each title mean:
 
 - [Projects](#projects)
   - [🟩 Phishing email analysis: a fake casino offer, taken apart](#-phishing-email-analysis-a-fake-casino-offer-taken-apart)
+  - [🟧 MITRE ATT&CK mapping of the phishing email](#-mitre-attck-mapping-of-the-phishing-email)
+  - [🟥 Incident priority guide (P1–P4)](#-incident-priority-guide-p1p4)
+  - [🟥 Analyst note: the phishing incident, written for a customer](#-analyst-note-the-phishing-incident-written-for-a-customer)
   - [🟩 Home lab: a safe Ubuntu sandbox in VirtualBox](#-home-lab-a-safe-ubuntu-sandbox-in-virtualbox)
-  - 🟩 SIEM home lab _(coming next)_
+  - 🟥 Incident response SOP _(coming next)_
 
-## [🟩 Phishing email analysis: a fake casino offer, taken apart](https://github.com/MuhannedF/cyber-security-studies/tree/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis)
+## [🟩 Phishing email analysis: a fake casino offer, taken apart](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis)
 
 A real phishing email pretending to be "Wildsino casino rewards", analysed end to end the way a SOC analyst would: 14-point body checklist, full header analysis, link reputation and a list of IOCs.
 
@@ -71,21 +76,38 @@ The email **failed SPF, DKIM and DMARC**. WHOIS showed the sending IP belongs to
   <img src="img/phishing-virustotal.png" alt="VirusTotal showing 9 of 93 vendors flagging the phishing domain" width="49%">
 </p>
 
-Done in an isolated VM with MXToolbox, spf-record.com, who.is and VirusTotal. You can read the [full write-up with 17 screenshots](https://github.com/MuhannedF/cyber-security-studies/tree/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis).
+Done in an isolated VM with MXToolbox, spf-record.com, who.is and VirusTotal. You can read the [full write-up with 17 screenshots](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis).
 
-## [🟩 Home lab: a safe Ubuntu sandbox in VirtualBox](https://github.com/MuhannedF/cyber-security-studies/tree/main/06-Networking-Fundamentals/6.1-Project-Home-Lab-VirtualBox)
+## [🟧 MITRE ATT&CK mapping of the phishing email](https://github.com/MuhannedF/soc-analyst-portfolio/blob/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis/MITRE-ATTACK-Mapping.md)
+
+Every finding from the phishing analysis mapped to MITRE ATT&CK: **10 techniques across 5 tactics**, each marked as confirmed or likely, with a heatmap built in the **ATT&CK Navigator**. It also shows where the attack sat on the **cyber kill chain**: stopped at **Delivery**, because the spam filter caught it and nobody clicked.
+
+<p align="center">
+  <img src="img/attack-navigator-heatmap.png" alt="ATT&CK Navigator heatmap of the phishing email's techniques" width="90%">
+</p>
+
+## [🟥 Incident priority guide (P1–P4)](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/02-Incident-Triage/2.2-Guide-Incident-Priority-P1-P4)
+
+How a SOC decides how urgent an alert is: **Priority = Impact + Urgency**, a priority matrix, real examples for each level, example response targets, and when to raise or lower a rating as new facts come in.
+
+## [🟥 Analyst note: the phishing incident, written for a customer](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/05-Customer-Relations/5.1-Analyst-Note-Phishing-Incident)
+
+The same phishing investigation rewritten as the ticket note a customer would receive: summary first, source and target info, a **P4** rating with the reasoning, clear recommended actions and the IOCs.
+
+## [🟩 Home lab: a safe Ubuntu sandbox in VirtualBox](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/06-Networking-Fundamentals/6.1-Project-Home-Lab-VirtualBox)
 
 An Ubuntu 26.04 virtual machine used as a sandbox for handling malicious samples, with the shared clipboard and drag-and-drop turned off so nothing can leak to the host, and a clean snapshot to roll back to after every analysis.
 
 # Evidence portfolio
 
-All my work lives in **[cyber-security-studies](https://github.com/MuhannedF/cyber-security-studies)**, with each project filed under the SOC skill it proves (incident triage, networking and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/cyber-security-studies/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
+All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-analyst-portfolio)**, with each project filed under the SOC skill it proves (incident triage, customer relations, networking and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/soc-analyst-portfolio/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
 
 # Learning
 
 | Programme | Provider | Covers |
 | --- | --- | --- |
-| SOC+ (in progress) | Empirical Training, Cyber Hub | Evidence portfolios, cyber attacks and the kill chain, email attacks and detection, SIEM, incident triage and response |
+| SOC+ Preview (week 1 done) | Empirical Training, Cyber Hub | Evidence portfolios, cyber attacks and the kill chain, email attacks and detection |
+| Cyber Foundations (in progress) | Empirical Training, Cyber Hub | Security principles, MITRE ATT&CK, networking, SOC operations, triage and incident response |
 | CompTIA Security+ (goal) | CompTIA | Security fundamentals certification |
 
 # Connect with me
@@ -93,7 +115,7 @@ All my work lives in **[cyber-security-studies](https://github.com/MuhannedF/cyb
 <a href="https://github.com/MuhannedF" target="_blank">
 <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="https://github.com/MuhannedF/cyber-security-studies" target="_blank">
+<a href="https://github.com/MuhannedF/soc-analyst-portfolio" target="_blank">
 <img src="https://img.shields.io/badge/portfolio-%230e4d4a.svg?&style=for-the-badge&logo=bookstack&logoColor=white" alt="Portfolio" />
 </a>
 </div>
