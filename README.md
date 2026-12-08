@@ -8,6 +8,7 @@
 - 🔎 Analysing real phishing emails: body red flags, SPF / DKIM / DMARC, relay hops, WHOIS and VirusTotal
 - 🗺️ Mapping attacks to **MITRE ATT&CK** and the cyber kill chain
 - 🚦 Triaging like a SOC: rating incidents **P1–P4** and writing **customer-facing analyst notes**
+- 🚨 Following a full **incident response** process: contain, eradicate, recover and learn (PICERL / NIST)
 - 🧪 Running my own **home lab** in VirtualBox (Ubuntu sandbox) to handle malicious samples safely
 - 📂 Building an **evidence portfolio** that shows what I can do, not just what I've read
 - 🎯 Working toward **CompTIA Security+** and a first role in a Security Operations Centre
@@ -47,7 +48,7 @@ Hover over an icon to see its name.
 </div>
 </td></tr></table>
 
-Also: email header analysis (MXToolbox), SPF / DKIM / DMARC checks, WHOIS and IP reputation, IOC extraction, MITRE ATT&CK mapping (ATT&CK Navigator), the cyber kill chain, incident prioritisation (impact + urgency, P1–P4), analyst notes, phishing / BEC / spoofing techniques.
+Also: email header analysis (MXToolbox), SPF / DKIM / DMARC checks, WHOIS and IP reputation, IOC extraction, MITRE ATT&CK mapping (ATT&CK Navigator), the cyber kill chain, incident prioritisation (impact + urgency, P1–P4), incident response (PICERL, NIST SP 800-61), analyst notes, phishing / BEC / spoofing techniques.
 
 # Projects
 
@@ -62,8 +63,9 @@ To make my projects easy to scan, here's what the icons in each title mean:
   - [🟧 MITRE ATT&CK mapping of the phishing email](#-mitre-attck-mapping-of-the-phishing-email)
   - [🟥 Incident priority guide (P1–P4)](#-incident-priority-guide-p1p4)
   - [🟥 Analyst note: the phishing incident, written for a customer](#-analyst-note-the-phishing-incident-written-for-a-customer)
+  - [🟥 Incident response SOP: the six stages, step by step](#-incident-response-sop-the-six-stages-step-by-step)
   - [🟩 Home lab: a safe Ubuntu sandbox in VirtualBox](#-home-lab-a-safe-ubuntu-sandbox-in-virtualbox)
-  - 🟥 Incident response SOP _(coming next)_
+  - 🟩 Malware traffic analysis with Wireshark _(coming next)_
 
 ## [🟩 Phishing email analysis: a fake casino offer, taken apart](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis)
 
@@ -94,13 +96,17 @@ How a SOC decides how urgent an alert is: **Priority = Impact + Urgency**, a pri
 
 The same phishing investigation rewritten as the ticket note a customer would receive: summary first, source and target info, a **P4** rating with the reasoning, clear recommended actions and the IOCs.
 
+## [🟥 Incident response SOP: the six stages, step by step](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/03-Incident-Response/3.1-SOP-Incident-Response)
+
+What a SOC does once an incident is confirmed, as a checklist for each stage: **Preparation, Identification, Containment, Eradication, Recovery and Lessons Learned**, lined up against **NIST SP 800-61**. It includes the roles in a response team, a worked example (my phishing email, if the user had typed their password) and an incident record template.
+
 ## [🟩 Home lab: a safe Ubuntu sandbox in VirtualBox](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/06-Networking-Fundamentals/6.1-Project-Home-Lab-VirtualBox)
 
 An Ubuntu 26.04 virtual machine used as a sandbox for handling malicious samples, with the shared clipboard and drag-and-drop turned off so nothing can leak to the host, and a clean snapshot to roll back to after every analysis.
 
 # Evidence portfolio
 
-All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-analyst-portfolio)**, with each project filed under the SOC skill it proves (incident triage, customer relations, networking and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/soc-analyst-portfolio/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
+All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-analyst-portfolio)**, with each project filed under the SOC skill it proves (incident triage, incident response, customer relations, networking and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/soc-analyst-portfolio/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
 
 # Learning
 
