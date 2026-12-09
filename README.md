@@ -127,6 +127,9 @@ All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-
 <a href="https://github.com/MuhannedF" target="_blank">
 <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
+<a href="https://www.linkedin.com/in/fakroun/" target="_blank">
+<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
 <a href="https://github.com/MuhannedF/soc-analyst-portfolio" target="_blank">
 <img src="https://img.shields.io/badge/portfolio-%230e4d4a.svg?&style=for-the-badge&logo=bookstack&logoColor=white" alt="Portfolio" />
 </a>
