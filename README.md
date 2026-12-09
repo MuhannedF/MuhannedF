@@ -9,6 +9,7 @@
 - 🗺️ Mapping attacks to **MITRE ATT&CK** and the cyber kill chain
 - 🚦 Triaging like a SOC: rating incidents **P1–P4** and writing **customer-facing analyst notes**
 - 🚨 Following a full **incident response** process: contain, eradicate, recover and learn (PICERL / NIST)
+- 🎮 Researching real attacks: the **Rockstar GTA VI breach**, **PS5 jailbreaks** and how console makers defend their platforms
 - 🧪 Running my own **home lab** in VirtualBox (Ubuntu sandbox) to handle malicious samples safely
 - 📂 Building an **evidence portfolio** that shows what I can do, not just what I've read
 - 🎯 Working toward **CompTIA Security+** and a first role in a Security Operations Centre
@@ -48,7 +49,7 @@ Hover over an icon to see its name.
 </div>
 </td></tr></table>
 
-Also: email header analysis (MXToolbox), SPF / DKIM / DMARC checks, WHOIS and IP reputation, IOC extraction, MITRE ATT&CK mapping (ATT&CK Navigator), the cyber kill chain, incident prioritisation (impact + urgency, P1–P4), incident response (PICERL, NIST SP 800-61), analyst notes, phishing / BEC / spoofing techniques.
+Also: email header analysis (MXToolbox), SPF / DKIM / DMARC checks, WHOIS and IP reputation, IOC extraction, MITRE ATT&CK mapping (ATT&CK Navigator), the cyber kill chain, incident prioritisation (impact + urgency, P1–P4), incident response (PICERL, NIST SP 800-61), threat modelling, static code review, analyst notes, phishing / BEC / spoofing techniques.
 
 # Projects
 
@@ -65,6 +66,7 @@ To make my projects easy to scan, here's what the icons in each title mean:
   - [🟥 Analyst note: the phishing incident, written for a customer](#-analyst-note-the-phishing-incident-written-for-a-customer)
   - [🟥 Incident response SOP: the six stages, step by step](#-incident-response-sop-the-six-stages-step-by-step)
   - [🟩 Home lab: a safe Ubuntu sandbox in VirtualBox](#-home-lab-a-safe-ubuntu-sandbox-in-virtualbox)
+  - [🟧 Game and console security: the Rockstar breach, PS5 jailbreaks and Xbox Dev Mode](#-game-and-console-security-the-rockstar-breach-ps5-jailbreaks-and-xbox-dev-mode)
   - 🟩 Malware traffic analysis with Wireshark _(coming next)_
 
 ## [🟩 Phishing email analysis: a fake casino offer, taken apart](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/02-Incident-Triage/2.1-Project-Phishing-Email-Analysis)
@@ -104,9 +106,13 @@ What a SOC does once an incident is confirmed, as a checklist for each stage: **
 
 An Ubuntu 26.04 virtual machine used as a sandbox for handling malicious samples, with the shared clipboard and drag-and-drop turned off so nothing can leak to the host, and a clean snapshot to roll back to after every analysis.
 
+## [🟧 Game and console security: the Rockstar breach, PS5 jailbreaks and Xbox Dev Mode](https://github.com/MuhannedF/soc-analyst-portfolio/tree/main/07-Threat-Intelligence/7.1-Report-Game-Console-Security)
+
+A four-part research report. The **2022 Rockstar breach** that leaked GTA VI footage, analysed like a SOC incident: a timeline up to the November 2026 sentencing, the kill chain, an **ATT&CK mapping** and the alerts that could have caught it. A **PS5 jailbreak** explained as four broken security boundaries, each matched to a real attack technique. A **threat model and static code review** of ps5upload, the tool used to inject a GTA VI mod menu. And a comparison with **Xbox Developer Mode**, Microsoft's official, sandboxed alternative. No exploits were run: the report explains how attacks work, not how to do them.
+
 # Evidence portfolio
 
-All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-analyst-portfolio)**, with each project filed under the SOC skill it proves (incident triage, incident response, customer relations, networking and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/soc-analyst-portfolio/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
+All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-analyst-portfolio)**, with each project filed under the SOC skill it proves (incident triage, incident response, customer relations, networking, threat intelligence and more as I build them). The [Evidence Portfolio Breakdown](https://github.com/MuhannedF/soc-analyst-portfolio/blob/main/SOC-Evidence-Portfolio-Breakdown.md) lists every piece of evidence and the roadmap of what's next.
 
 # Learning
 
