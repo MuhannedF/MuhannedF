@@ -3,8 +3,12 @@
 </p>
 
 ### <div align="center">I'm Muhanned. I'm training to become a SOC analyst 🛡️ 🇬🇧</div>
+<div align="center"><b>Aspiring SOC Analyst | Incident Triage | Incident Response | Threat Intelligence</b></div>
+<br/>
 
-- 🎓 Studying the **SOC+** programme with Empirical Training (Cyber Hub): SIEM, incident triage, incident response, ITSM and threat intelligence
+I'm building a hands-on portfolio of SOC evidence, turning what I learn into real investigations, guides and reports, so I can move into a Security Operations Centre role. Every project is organised by the SOC skill it proves.
+
+- 🎓 Training in SOC operations: SIEM, incident triage, incident response, ITSM and threat intelligence
 - 🔎 Analysing real phishing emails: body red flags, SPF / DKIM / DMARC, relay hops, WHOIS and VirusTotal
 - 🗺️ Mapping attacks to **MITRE ATT&CK** and the cyber kill chain
 - 🚦 Triaging like a SOC: rating incidents **P1–P4** and writing **customer-facing analyst notes**
@@ -116,11 +120,10 @@ All my work lives in **[soc-analyst-portfolio](https://github.com/MuhannedF/soc-
 
 # Learning
 
-| Programme | Provider | Covers |
+| Area | Status | Covers |
 | --- | --- | --- |
-| SOC+ Preview (week 1 done) | Empirical Training, Cyber Hub | Evidence portfolios, cyber attacks and the kill chain, email attacks and detection |
-| Cyber Foundations (in progress) | Empirical Training, Cyber Hub | Security principles, MITRE ATT&CK, networking, SOC operations, triage and incident response |
-| CompTIA Security+ (goal) | CompTIA | Security fundamentals certification |
+| SOC analyst training | In progress | Security principles, MITRE ATT&CK and the kill chain, networking, email attacks, SOC operations, triage and incident response |
+| CompTIA Security+ | Goal | Security fundamentals certification |
 
 # Connect with me
 <div align="center">
